@@ -1,0 +1,13 @@
+{
+  "name": "browse-container",
+  "version": "2.0.0",
+  "description": "Headless Chromium streaming container",
+  "main": "browser.js",
+  "scripts": {
+    "start": "node browser.js"
+  },
+  "dependencies": {
+    "puppeteer-core": "^21.0.0",
+    "ws": "^8.18.0"
+  }
+}

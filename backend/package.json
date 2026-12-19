@@ -1,0 +1,17 @@
+{
+  "name": "browse-backend",
+  "version": "3.0.0",
+  "description": "Orchestrator backend: spins up Docker containers and relays WebSocket streams",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dockerode": "^4.0.2",
+    "express": "^4.19.2",
+    "uuid": "^14.0.0",
+    "ws": "^8.18.0"
+  }
+}
